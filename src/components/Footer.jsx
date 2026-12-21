@@ -13,7 +13,7 @@ export default function Footer() {
 
         <div className="footer-center">
           <p className="footer-copy">
-            &copy; <span id="current-year">{currentYear}</span> Muhammad Hamad Asghar. Built with React 19, GSAP &amp; Vite.
+            &copy; <span id="current-year">{currentYear}</span> Muhammad Hamad Asghar. Designed and built in Lahore.
           </p>
         </div>
 
@@ -25,7 +25,7 @@ export default function Footer() {
 
         <div className="footer-right">
           <span className="footer-ci-badge">
-            <span className="footer-ci-dot"></span> CI/CD Automated on GitHub Actions
+            <span className="footer-ci-dot"></span> Deployed via GitHub Pages
           </span>
         </div>
       </div>

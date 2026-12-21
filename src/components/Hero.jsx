@@ -80,6 +80,8 @@ export default function Hero() {
               Computer Science student at <strong>Riphah International University</strong> (7th semester, Class of 2027) and Lead Developer of <strong>DataMind</strong>, my AI final year project. I build with <strong>Python &bull; C++ &bull; Java &bull; JavaScript &bull; AI</strong> — and I&rsquo;m open to software engineering internships and entry-level opportunities in Lahore or remote.
             </p>
 
+            <p className="hero-signature profile-reveal">— Hamad, Lahore</p>
+
             <div className="profile-cta-row profile-reveal">
               <div className="hero-actions">
                 <a href="#projects" className="btn btn-pill-dark">

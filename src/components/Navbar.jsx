@@ -18,8 +18,8 @@ export default function Navbar() {
     <header className={`site-header ${scrolled ? 'is-scrolled' : ''}`}>
       <div className="container header-container">
         <a href="#hero" className="brand-logo" aria-label="Hamad Asghar Homepage" onClick={closeMenu}>
-          <span className="brand-title">HAMAD</span>
-          <span className="brand-dot">.</span>
+          <span className="brand-monogram" aria-hidden="true">HA</span>
+          <span className="brand-title">Hamad Asghar</span>
         </a>
 
         <button

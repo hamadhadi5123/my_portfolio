@@ -26,33 +26,33 @@ export default function About() {
     <section id="about" className="section about-section" ref={sectionRef}>
       <div className="container">
         <div className="section-header">
-          <span className="section-tag">Profile Overview</span>
-          <h2 className="section-title">About Me</h2>
+          <span className="section-tag">01 — About</span>
+          <h2 className="section-title">A little about me</h2>
           <div className="accent-bar"></div>
         </div>
 
         <div className="about-grid">
           <div className="about-card">
             <div className="about-card-badge">01</div>
-            <h3 className="about-card-title">Academic Journey</h3>
+            <h3 className="about-card-title">Where I am</h3>
             <p>
-              Hello! My name is <strong>Hamad</strong> — an aspiring software engineer in my 7th semester of BS Computer Science at <strong>Riphah International University</strong> (Class of 2027), based in Lahore, Pakistan, with a 3.89 grade and a Certificate of Merit for academic excellence.
+              I&rsquo;m <strong>Hamad</strong>, a 7th-semester BS Computer Science student at <strong>Riphah International University</strong> in Lahore (Class of 2027). I&rsquo;ve kept a 3.89 grade so far and made the Vice Chancellor&rsquo;s Honor List in Spring 2024 — the certificate is framed, the pressure is ongoing.
             </p>
           </div>
 
           <div className="about-card">
             <div className="about-card-badge">02</div>
-            <h3 className="about-card-title">Technical Domain</h3>
+            <h3 className="about-card-title">What I build with</h3>
             <p>
-              I work with <strong>Python, C++, Java, and JavaScript</strong>, plus React, Flutter &amp; Dart, Firebase, MySQL, MongoDB, and SQLite — building web, mobile, desktop, and AI-powered software.
+              Day to day that&rsquo;s <strong>Python, C++, Java, and JavaScript</strong>, with React on the web, Flutter &amp; Dart on mobile, and MySQL, MongoDB, SQLite, and Firebase behind the scenes. I like picking the boring, reliable tool and making it feel good.
             </p>
           </div>
 
           <div className="about-card">
             <div className="about-card-badge">03</div>
-            <h3 className="about-card-title">Capstone &amp; Vision</h3>
+            <h3 className="about-card-title">What I&rsquo;m working on</h3>
             <p>
-              I&rsquo;m the Lead Developer of <strong>DataMind</strong>, my final year project: a Python/PySide6 desktop AI co-pilot that helps students learn data science without becoming dependent on AI. I&rsquo;m open to software engineering internships and entry-level roles in Lahore or remote.
+              Right now I&rsquo;m leading <strong>DataMind</strong>, my final year project — a desktop AI co-pilot that helps students learn data science without letting AI do all the thinking. Next step: a software engineering internship in Lahore, or remote.
             </p>
           </div>
         </div>

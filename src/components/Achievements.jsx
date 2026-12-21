@@ -36,11 +36,11 @@ export default function Achievements() {
     <section id="achievements" className="section achievements-section">
       <div className="container">
         <div className="section-header">
-          <span className="section-tag">Recognition</span>
-          <h2 className="section-title">Achievements &amp; Certifications</h2>
+          <span className="section-tag">05 — Achievements</span>
+          <h2 className="section-title">Recognition so far</h2>
           <div className="accent-bar"></div>
           <p className="section-intro">
-            Academic honors and industry certifications earned alongside project work.
+            A few things I&rsquo;m quietly proud of, earned alongside the project work.
           </p>
         </div>
 

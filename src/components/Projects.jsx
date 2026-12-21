@@ -11,7 +11,7 @@ const PROJECTS_DATA = [
     art: 'art-datamind',
     icon: 'AI',
     link: 'https://github.com/hamadhadi5123/MyFYP',
-    description: 'Desktop AI co-pilot (Python, PySide6, SQLite) that helps students learn data science without becoming dependent on AI, using a five-level \u201cfading\u201d support system that moves learners from full guidance to complete independence.',
+    description: 'I&rsquo;m leading this one. It&rsquo;s a desktop AI co-pilot (Python, PySide6, SQLite) that helps students learn data science without becoming dependent on AI, using a five-level \u201cfading\u201d support system that moves learners from full guidance to complete independence.',
     tags: ['Python', 'PySide6', 'SQLite', 'Artificial Intelligence'],
     highlight: true
   },
@@ -24,7 +24,7 @@ const PROJECTS_DATA = [
     art: 'art-buddy',
     icon: 'BB',
     link: 'https://github.com/hamadhadi5123/Buddy-Bills-Flutter-App',
-    description: 'Flutter and Dart expense-splitting app inspired by Splitwise, with Firebase Authentication (email, Google, and phone OTP), Cloud Firestore, equal and unequal bill splitting, and a debt-simplification algorithm that minimizes settlement transactions.',
+    description: 'Built because splitting a hostel dinner bill should not take twenty minutes. Flutter and Dart, Firebase sign-in (email, Google, phone OTP), Firestore, equal and unequal splits, and an algorithm that works out the fewest payments to settle up.',
     tags: ['Flutter', 'Dart', 'Firebase', 'Cloud Firestore'],
     highlight: false
   },
@@ -37,7 +37,7 @@ const PROJECTS_DATA = [
     art: 'art-candy',
     icon: 'CC',
     link: 'https://github.com/hamadhadi5123/Candy-Crush-Game-in-C-',
-    description: 'Match-3 game built in C++ with SFML (and a JavaFX/MySQL version), featuring matrix-based match detection, cascading tiles, combo scoring, timed mode, sound effects, and persistent high scores.',
+    description: 'My Programming Fundamentals project, later rebuilt in JavaFX with MySQL. Match detection on a grid, cascading tiles, combo scoring, a timer, sound effects, and high scores that survive closing the game.',
     tags: ['C++', 'SFML', 'JavaFX', 'MySQL'],
     highlight: false
   },
@@ -50,7 +50,7 @@ const PROJECTS_DATA = [
     art: 'art-hotel',
     icon: 'HB',
     link: 'https://github.com/hamadhadi5123/Hotel-Room-Booking-System-Website',
-    description: 'Full-stack hotel booking website with guest and staff authentication, room availability checking with double-booking prevention, guest reviews and ratings, an admin portal, and card, JazzCash, and EasyPaisa payment options.',
+    description: 'A complete booking site, front to back: guest and staff accounts, availability checks that stop double-bookings, reviews and ratings, an admin side, and payments by card, JazzCash, or EasyPaisa.',
     tags: ['JavaScript', 'Full-Stack', 'Authentication', 'Payments'],
     highlight: false
   },
@@ -62,7 +62,7 @@ const PROJECTS_DATA = [
     badge: 'Game Development',
     art: 'art-car',
     icon: '3D',
-    description: 'Interactive 3D vehicle driving simulation developed with the Unity engine, featuring wheel collider physics simulation, custom vehicle input handling, obstacle hazards, and track checkpoints.',
+    description: 'A 3D driving game in Unity. Wheel-collider physics, checkpoints, obstacles — and a lot of tuning until the car stopped flipping on every turn.',
     tags: ['Unity', 'C# Scripting', 'Game Physics', '3D Navigation'],
     highlight: false
   }
@@ -90,11 +90,11 @@ export default function Projects() {
     <section id="projects" className="section projects-section">
       <div className="container">
         <div className="section-header">
-          <span className="section-tag">Portfolio Work</span>
-          <h2 className="section-title">Selected Projects</h2>
+          <span className="section-tag">03 — Projects</span>
+          <h2 className="section-title">Things I&rsquo;ve built</h2>
           <div className="accent-bar"></div>
           <p className="section-intro">
-            Real projects from my GitHub — an AI final year project, a Flutter app, a full-stack booking website, and algorithmic games.
+            Everything below is on my GitHub. DataMind is the big one right now; the rest taught me mobile, web, and how games tick.
           </p>
         </div>
 

@@ -29,8 +29,8 @@ export default function Education() {
     <section id="education" className="section education-section">
       <div className="container">
         <div className="section-header">
-          <span className="section-tag">Qualification</span>
-          <h2 className="section-title">Education History</h2>
+          <span className="section-tag">04 — Education</span>
+          <h2 className="section-title">Where I studied</h2>
           <div className="accent-bar"></div>
           <p className="section-intro">
             Formal academic background and ongoing undergraduate computer science degree studies.

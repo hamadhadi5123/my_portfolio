@@ -68,11 +68,11 @@ export default function Skills() {
     <section id="skills" className="section skills-section">
       <div className="container">
         <div className="section-header">
-          <span className="section-tag">Competencies</span>
-          <h2 className="section-title">Technical Skills</h2>
+          <span className="section-tag">02 — Skills</span>
+          <h2 className="section-title">Tools I actually use</h2>
           <div className="accent-bar"></div>
           <p className="section-intro">
-            Comprehensive technical competencies built through academic coursework, programming labs, and project implementations.
+            Mostly learned the honest way: coursework, labs, and projects that broke a few times before they worked.
           </p>
         </div>
 

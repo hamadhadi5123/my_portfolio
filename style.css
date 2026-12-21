@@ -1498,3 +1498,209 @@ body {
   .profile-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .section { padding-block: 60px; }
 }
+
+/* ==========================================================================
+   Editorial pass: paper, serif display, rules, numbered sections.
+   Deliberately not a template — asymmetric, print-inspired, personal.
+   ========================================================================== */
+:root {
+  --font-display: Georgia, "Iowan Old Style", "Times New Roman", serif;
+}
+
+body {
+  background-color: var(--bg-page);
+  background-image:
+    radial-gradient(rgba(18, 19, 22, 0.045) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+.brand-logo { display: inline-flex; align-items: center; gap: 11px; text-decoration: none; }
+.brand-monogram {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 38px; height: 38px;
+  border: 1.5px solid var(--text-primary);
+  border-radius: 50%;
+  font-family: var(--font-display);
+  font-style: italic; font-weight: 700; font-size: 0.92rem;
+  color: var(--text-primary);
+  background: var(--bg-surface);
+  box-shadow: 2px 2px 0 var(--accent-gold);
+}
+.brand-title {
+  font-family: var(--font-display);
+  font-size: 1.18rem; font-weight: 700; letter-spacing: 0.2px;
+  color: var(--text-primary);
+}
+
+/* Hero: print-like, no gradient text */
+.profile-hero { background: transparent; }
+.profile-card {
+  border: 1px solid rgba(18, 19, 22, 0.16);
+  border-radius: 18px;
+  box-shadow: 10px 12px 0 rgba(184, 134, 40, 0.16), 0 30px 60px -30px rgba(18,19,22,0.35);
+}
+.profile-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+.profile-tagline {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+.hero-highlight {
+  background: none;
+  -webkit-text-fill-color: currentColor;
+  color: var(--accent-gold);
+  box-shadow: inset 0 -0.32em 0 rgba(39, 196, 110, 0.22);
+}
+.hero-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 2.2px;
+  color: var(--accent-emerald);
+}
+.hero-signature {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.22rem;
+  color: var(--text-primary);
+  margin: -8px 0 26px;
+  transform: rotate(-1.2deg);
+  transform-origin: left center;
+}
+.profile-stats li {
+  background: transparent;
+  border: none;
+  border-top: 2px solid var(--text-primary);
+  border-radius: 0;
+  padding: 12px 4px 0;
+}
+.profile-stats strong { font-family: var(--font-display); font-size: 1.18rem; }
+.btn-pill-dark, .btn-pill-outline, .social-link, .footer-socials a {
+  border-radius: 6px;
+}
+.open-badge { border-radius: 6px; }
+
+/* Section headers: numbered, ruled, serif */
+.section { border-bottom: 1px solid rgba(18,19,22,0.14); }
+.section-header { text-align: left; margin-bottom: 44px; }
+.section-tag {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 2.4px;
+  text-transform: uppercase;
+  color: var(--accent-emerald);
+  background: none;
+  padding: 0;
+  border: none;
+}
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+.accent-bar {
+  width: 100%;
+  height: 1px;
+  background: rgba(18,19,22,0.22);
+  margin: 18px 0 0;
+  position: relative;
+  border-radius: 0;
+}
+.accent-bar::after {
+  content: "";
+  position: absolute; left: 0; top: -2px;
+  width: 72px; height: 5px;
+  background: var(--accent-gold);
+}
+.section-intro { margin-top: 16px; max-width: 640px; }
+
+/* About: editorial columns, offset middle card */
+.about-card {
+  border-radius: 10px;
+  border: 1px solid rgba(18,19,22,0.14);
+  box-shadow: 6px 6px 0 rgba(18,19,22,0.06);
+}
+.about-card:nth-child(2) { transform: translateY(18px); }
+.about-card-badge {
+  font-family: var(--font-display);
+  font-style: italic;
+  background: none;
+  color: var(--accent-gold);
+  font-size: 1.5rem;
+  width: auto; height: auto;
+  border: none; box-shadow: none;
+}
+.about-card-title { font-family: var(--font-display); font-size: 1.3rem; }
+
+/* Projects: case-study list feel, featured spans wide */
+.projects-grid { counter-reset: project; }
+.project-card {
+  border-radius: 10px;
+  border: 1px solid rgba(18,19,22,0.14);
+  box-shadow: 6px 6px 0 rgba(18,19,22,0.05);
+  position: relative;
+}
+.project-card::before {
+  counter-increment: project;
+  content: "No. " counter(project, decimal-leading-zero);
+  position: absolute;
+  top: 16px; right: 18px;
+  z-index: 3;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 1.6px;
+  color: rgba(255,255,255,0.92);
+  text-shadow: 0 1px 8px rgba(0,0,0,0.45);
+}
+.project-title { font-family: var(--font-display); font-size: 1.42rem; letter-spacing: -0.3px; }
+.project-thumb { height: 104px; border-radius: 6px; }
+.project-thumb-icon {
+  font-family: var(--font-display);
+  font-style: italic;
+  border-radius: 50%;
+  width: 58px; height: 58px;
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 0;
+  font-size: 1.15rem;
+}
+@media (min-width: 993px) {
+  .project-card.is-highlighted { grid-column: span 2; }
+  .project-card.is-highlighted .project-desc { max-width: 640px; font-size: 1.02rem; }
+}
+
+/* Skills / achievements / hobbies: flatter, ruled */
+.skill-category-card, .achievement-card, .hobby-card, .education-card {
+  border-radius: 10px;
+  border: 1px solid rgba(18,19,22,0.13);
+  box-shadow: 5px 5px 0 rgba(18,19,22,0.05);
+}
+.category-heading, .achievement-title, .hobby-name {
+  font-family: var(--font-display);
+}
+.hobby-emoji {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.35rem;
+  color: var(--accent-gold);
+  display: block;
+  margin-bottom: 10px;
+}
+.achievement-icon {
+  border-radius: 50%;
+  background: var(--bg-dark);
+  box-shadow: 3px 3px 0 var(--accent-gold);
+}
+.tag-pill { border-radius: 4px; font-family: var(--font-mono); font-size: 0.74rem; }
+
+/* Footer signature */
+.footer-brand { font-family: var(--font-display); font-style: italic; letter-spacing: 0.4px; }
+.site-footer { border-top: 2px solid var(--text-primary); }
+
+@media (max-width: 992px) {
+  .about-card:nth-child(2) { transform: none; }
+  .profile-card { box-shadow: 6px 8px 0 rgba(184,134,40,0.16), 0 24px 48px -28px rgba(18,19,22,0.35); }
+}

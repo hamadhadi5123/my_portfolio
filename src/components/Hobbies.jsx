@@ -1,11 +1,11 @@
 import React from 'react';
 
 const HOBBIES = [
-  { name: 'Coding', icon: '💻', desc: 'Exploring algorithmic puzzles, modern web frameworks & utility tools' },
-  { name: 'Cycling', icon: '🚴', desc: 'Staying active with outdoor endurance riding and fitness' },
-  { name: 'Painting', icon: '🎨', desc: 'Creative visual art, spatial aesthetics and sketch designs' },
-  { name: 'Badminton', icon: '🏸', desc: 'Fast reflex training, agility, and competitive rallies' },
-  { name: 'Cricket', icon: '🏏', desc: 'Strategic gameplay, teamwork, and athletic discipline' }
+  { name: 'Coding', icon: '01', desc: 'Side projects and puzzles, usually late at night with chai nearby.' },
+  { name: 'Cycling', icon: '02', desc: 'Early-morning rides around Lahore before the traffic wakes up.' },
+  { name: 'Painting', icon: '03', desc: 'Sketching and painting — where the design sense in my apps comes from.' },
+  { name: 'Badminton', icon: '04', desc: 'Fast rallies, faster excuses when I lose a point.' },
+  { name: 'Cricket', icon: '05', desc: 'Weekend matches with friends. Still arguing about that one LBW.' }
 ];
 
 export default function Hobbies() {
@@ -13,11 +13,11 @@ export default function Hobbies() {
     <section id="hobbies" className="section hobbies-section">
       <div className="container">
         <div className="section-header">
-          <span className="section-tag">Passions</span>
-          <h2 className="section-title">Hobbies &amp; Interests</h2>
+          <span className="section-tag">06 — Interests</span>
+          <h2 className="section-title">Away from the keyboard</h2>
           <div className="accent-bar"></div>
           <p className="section-intro">
-            Personal activities and creative pursuits that foster disciplined focus, physical energy, and innovation.
+            Not everything is code. These keep me sane between semesters.
           </p>
         </div>
 

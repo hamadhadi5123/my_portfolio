@@ -27,8 +27,8 @@ export default function Contact() {
     <section id="contact" className="section contact-section">
       <div className="container">
         <div className="section-header">
-          <span className="section-tag">Let's Connect</span>
-          <h2 className="section-title">Start a Conversation</h2>
+          <span className="section-tag">07 — Contact</span>
+          <h2 className="section-title">Say hello</h2>
           <div className="accent-bar"></div>
           <p className="section-intro">
             I&rsquo;m open to software engineering internships and entry-level opportunities in Lahore or remote. Feel free to reach out directly.
