@@ -60,3 +60,13 @@ test('profile positioning, achievements and project links are present', () => {
 test('no public phone number is published', () => {
   assert.doesNotMatch(html, /href=["']tel:/i);
 });
+
+test('hero uses LinkedIn banner cover with small avatar, no huge blob', () => {
+  assert.match(html, /images\/banner\.svg/i);
+  assert.match(html, /class=["'][^"']*profile-cover/i);
+  assert.match(html, /class=["'][^"']*profile-avatar/i);
+  assert.match(html, /Open to internships/i);
+  assert.doesNotMatch(html, /hero-organic-blob/i);
+  assert.doesNotMatch(html, /blob-portrait-layer/i);
+  assert.ok(existsSync(path.join(output, 'images', 'banner.svg')));
+});
