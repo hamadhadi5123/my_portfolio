@@ -69,6 +69,9 @@ test('hero uses LinkedIn banner cover with small avatar, no huge blob', () => {
   assert.doesNotMatch(html, /hero-organic-blob/i);
   assert.doesNotMatch(html, /blob-portrait-layer/i);
   assert.ok(existsSync(path.join(output, 'images', 'banner.svg')));
+  assert.match(html, /images\/profile\.svg/i);
+  assert.doesNotMatch(html, /images\/profile\.jpg/i);
+  assert.ok(existsSync(path.join(output, 'images', 'profile.svg')));
 });
 
 test('editorial personal voice, no emoji icons', () => {

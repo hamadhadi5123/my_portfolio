@@ -49,7 +49,7 @@ export default function Hero() {
           <div className="profile-body">
             <div className="profile-top profile-reveal">
               <img
-                src="./images/profile.jpg"
+                src="./images/profile.svg"
                 alt="Portrait of Muhammad Hamad Asghar"
                 className="profile-avatar"
                 width="128"
