@@ -56,7 +56,7 @@ video background gsap sy lgao animation professional tariky sy lgao aur achi c p
    - **Education Update:** Updated intermediate qualification from Pre-Engineering to **FSc - Pre-Medical (2021–2023) from BISE D.I. Khan Board** as requested.
    - **Skills Expanded:** Added React.js, Web Development (HTML/CSS/JS), Database Management & SQL, Mobile App Development (Flutter/Dart/Firebase), C++, Java, Python, OOP, DSA, Unity, and problem solving.
    - **Real Profile Portrait:** Extracted and cropped Muhammad Hamad Asghar's authentic portrait from the uploaded CV image into `public/images/profile.jpg`, with fallback to `avatar.svg`.
-   - **Direct Contact & Verification:** Added authentic phone (`0344-7971027`), location (`Jhoke Malkani, Tehsil Paharpur, Dist. D.I. Khan`), verified email (`muhammadhamadasghar@gmail.com`), and interactive copy-to-clipboard functionality.
+   - **Direct Contact & Verification:** Added email, LinkedIn, and GitHub contact links; phone number removed for privacy.
    - **Hobbies & Interests:** Added authentic hobbies from the CV (Coding, Cycling, Painting, Badminton, Cricket).
 
 3. **Interactive React Features:**

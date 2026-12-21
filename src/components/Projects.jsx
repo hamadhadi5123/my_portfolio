@@ -4,22 +4,28 @@ import gsap from 'gsap';
 const PROJECTS_DATA = [
   {
     id: 'datamind',
-    title: 'DataMind FYP',
-    category: 'Final Year Capstone',
+    title: 'DataMind — AI Co-Pilot for Educational Data Science',
+    category: 'Final Year Project • Lead Developer',
     tagCategory: 'fyp',
-    badge: 'FYP • In Development',
-    description: 'Undergraduate capstone project currently under active development. Explores data-driven intelligence, pattern identification, automated preprocessing pipelines, and predictive analytics models.',
-    tags: ['Python', 'Data Analytics', 'Machine Learning', 'Research & Dev'],
+    badge: 'FYP • Lead Developer',
+    art: 'art-datamind',
+    icon: 'AI',
+    link: 'https://github.com/hamadhadi5123/MyFYP',
+    description: 'Desktop AI co-pilot (Python, PySide6, SQLite) that helps students learn data science without becoming dependent on AI, using a five-level \u201cfading\u201d support system that moves learners from full guidance to complete independence.',
+    tags: ['Python', 'PySide6', 'SQLite', 'Artificial Intelligence'],
     highlight: true
   },
   {
     id: 'buddybills',
-    title: 'Buddy Bills Mobile App',
+    title: 'Buddy Bills — Expense Splitting App',
     category: 'Mobile Application',
     tagCategory: 'mobile',
     badge: 'Mobile App',
-    description: 'A shared expense tracking and bill splitting application created with Flutter, Dart, and Firebase to help roommates and student groups balance ledgers and divide recurring liabilities transparently.',
-    tags: ['Flutter', 'Dart', 'Firebase fundamentals', 'State Management'],
+    art: 'art-buddy',
+    icon: 'BB',
+    link: 'https://github.com/hamadhadi5123/Buddy-Bills-Flutter-App',
+    description: 'Flutter and Dart expense-splitting app inspired by Splitwise, with Firebase Authentication (email, Google, and phone OTP), Cloud Firestore, equal and unequal bill splitting, and a debt-simplification algorithm that minimizes settlement transactions.',
+    tags: ['Flutter', 'Dart', 'Firebase', 'Cloud Firestore'],
     highlight: false
   },
   {
@@ -28,18 +34,24 @@ const PROJECTS_DATA = [
     category: 'Game & Algorithms',
     tagCategory: 'games',
     badge: 'Game • PF & OOP',
-    description: 'Grid-based tile matching game written in C++ implementing two-dimensional array matrix manipulations, pattern match validation, tile cascade drop mechanics, and score tracking.',
-    tags: ['C++', 'DSA', 'OOP', 'Game Logic'],
+    art: 'art-candy',
+    icon: 'CC',
+    link: 'https://github.com/hamadhadi5123/Candy-Crush-Game-in-C-',
+    description: 'Match-3 game built in C++ with SFML (and a JavaFX/MySQL version), featuring matrix-based match detection, cascading tiles, combo scoring, timed mode, sound effects, and persistent high scores.',
+    tags: ['C++', 'SFML', 'JavaFX', 'MySQL'],
     highlight: false
   },
   {
     id: 'hotelbooking',
-    title: 'Hotel Room Booking System',
-    category: 'Management System',
+    title: 'Hotel Room Booking System — Full-Stack Website',
+    category: 'Web Application',
     tagCategory: 'systems',
-    badge: 'Management System',
-    description: 'Java object-oriented reservation system managing room tier categorization, guest booking requests, real-time check-in and check-out status updates, and relational SQL database records.',
-    tags: ['Java', 'OOP', 'SQL', 'Database Management'],
+    badge: 'Full-Stack Web',
+    art: 'art-hotel',
+    icon: 'HB',
+    link: 'https://github.com/hamadhadi5123/Hotel-Room-Booking-System-Website',
+    description: 'Full-stack hotel booking website with guest and staff authentication, room availability checking with double-booking prevention, guest reviews and ratings, an admin portal, and card, JazzCash, and EasyPaisa payment options.',
+    tags: ['JavaScript', 'Full-Stack', 'Authentication', 'Payments'],
     highlight: false
   },
   {
@@ -48,6 +60,8 @@ const PROJECTS_DATA = [
     category: 'Game Development',
     tagCategory: 'games',
     badge: 'Game Development',
+    art: 'art-car',
+    icon: '3D',
     description: 'Interactive 3D vehicle driving simulation developed with the Unity engine, featuring wheel collider physics simulation, custom vehicle input handling, obstacle hazards, and track checkpoints.',
     tags: ['Unity', 'C# Scripting', 'Game Physics', '3D Navigation'],
     highlight: false
@@ -80,7 +94,7 @@ export default function Projects() {
           <h2 className="section-title">Selected Projects</h2>
           <div className="accent-bar"></div>
           <p className="section-intro">
-            A curated portfolio of honest academic coursework, mobile development, algorithmic games, and ongoing final year capstone research.
+            Real projects from my GitHub — an AI final year project, a Flutter app, a full-stack booking website, and algorithmic games.
           </p>
         </div>
 
@@ -129,6 +143,10 @@ export default function Projects() {
               key={p.id}
               className={`project-card ${p.highlight ? 'is-highlighted' : ''}`}
             >
+              <div className={`project-thumb ${p.art || ''}`} aria-hidden="true">
+                <span className="project-thumb-icon">{p.icon || '◆'}</span>
+                <span className="project-thumb-grid"></span>
+              </div>
               <div className="project-card-header">
                 <span className={`project-badge ${p.id === 'datamind' ? 'badge-fyp' : ''}`}>
                   {p.badge}
@@ -144,6 +162,12 @@ export default function Projects() {
                   <span key={tag} className="tag-pill">{tag}</span>
                 ))}
               </div>
+
+              {p.link && (
+                <a href={p.link} target="_blank" rel="noopener noreferrer" className="project-link">
+                  View on GitHub <span aria-hidden="true">&rarr;</span>
+                </a>
+              )}
             </article>
           ))}
         </div>

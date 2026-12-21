@@ -42,3 +42,21 @@ test('referenced local files exist in the build', () => {
   }
   assert.ok(checked > 0, 'No local asset references checked');
 });
+
+test('profile positioning, achievements and project links are present', () => {
+  assert.match(html, /Aspiring Software Engineer/i);
+  assert.match(html, /id=["']achievements["']/i);
+  assert.match(html, /Certificate of Merit/i);
+  assert.match(html, /Networking Basics/i);
+  assert.match(html, /JavaScript Essentials 2/i);
+  assert.match(html, /linkedin\.com\/in\/muhammad-hamad-asghar/i);
+  assert.match(html, /github\.com\/hamadhadi5123\/MyFYP/i);
+  assert.match(html, /github\.com\/hamadhadi5123\/Buddy-Bills-Flutter-App/i);
+  assert.match(html, /github\.com\/hamadhadi5123\/Hotel-Room-Booking-System-Website/i);
+  assert.match(html, /property=["']og:title["']/i);
+  assert.match(html, /rel=["']icon["']/i);
+});
+
+test('no public phone number is published', () => {
+  assert.doesNotMatch(html, /href=["']tel:/i);
+});

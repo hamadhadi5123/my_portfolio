@@ -22,17 +22,17 @@ The portfolio is implemented using modern **React 19, GSAP animation, and Vite**
 - **Frontend Stack:** React 19 component hierarchy (`App`, `Navbar`, `Hero`, `About`, `Skills`, `Projects`, `Education`, `Hobbies`, `Contact`, `Footer`) bundled by Vite with `@vitejs/plugin-react` and `gsap`.
 - **Semantic & Accessible:** Exactly one `<h1>` heading, semantic structural landmarks (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`), keyboard focus indicators, and WCAG AA contrast.
 - **Static Contract & Smoke Test Compatibility:** All key section IDs (`about`, `skills`, `projects`, `contact`, `education`) are preserved in static `index.html` within `#root`. As described in Section 20 of the lab manual, this guarantees that Vite's production build produces a `dist/index.html` that passes automated smoke tests (`npm test`) without requiring browser emulation.
-- **Truthful Content:** Authentic academic, lab, and capstone projects from Muhammad Hamad Asghar's resume. Direct contact uses verified `mailto:` and `tel:` links with real phone (`0344-7971027`) and email (`muhammadhamadasghar@gmail.com`).
+- **Truthful Content:** Authentic academic, lab, and capstone projects from Muhammad Hamad Asghar's resume. Direct contact uses email (`muhammadhamadasghar@gmail.com`), LinkedIn, and GitHub links. No phone number is published, for privacy.
 
 ---
 
 ## 2. Featured Projects, Skills & Education
 
 ### Featured Projects
-1. **DataMind FYP (In Development):** Final Year undergraduate capstone project researching automated data intelligence, machine learning patterns, and structured data analysis.
-2. **Buddy Bills Mobile App:** Mobile application created with Flutter, Dart, and Firebase fundamentals to track and split shared living costs and group liabilities.
+1. **DataMind — AI Co-Pilot for Educational Data Science (Lead Developer):** Final Year Project; Python/PySide6/SQLite desktop AI co-pilot with a five-level fading support system helping students learn data science without AI dependence. https://github.com/hamadhadi5123/MyFYP
+2. **Buddy Bills — Expense Splitting App:** Flutter/Dart app with Firebase Auth (email, Google, phone OTP), Cloud Firestore, equal/unequal splitting, and debt simplification. https://github.com/hamadhadi5123/Buddy-Bills-Flutter-App
 3. **Candy Crush Style Game:** C++ game (PF & OOP) applying two-dimensional arrays, data structures, tile cascade algorithms, and pattern matching mechanics.
-4. **Hotel Room Booking System:** Java object-oriented management system integrated with SQL database records for room reservations, availability, and guest status tracking.
+4. **Hotel Room Booking System — Full-Stack Website:** Guest/staff authentication, availability with double-booking prevention, reviews/ratings, admin portal, and card/JazzCash/EasyPaisa payments. https://github.com/hamadhadi5123/Hotel-Room-Booking-System-Website
 5. **Car Game using Unity:** Physics-driven vehicle simulation built in Unity with wheel collider physics, controller handling, and checkpoint loops.
 
 ### Core Technical Skills
@@ -41,8 +41,15 @@ The portfolio is implemented using modern **React 19, GSAP animation, and Vite**
 - **Computer Science Fundamentals:** Object-Oriented Programming (OOP), Data Structures & Algorithms (DSA), Relational Databases (SQL), Problem Solving
 - **Tools & Environments:** Git/GitHub, Unity Game Engine
 
+### Achievements & Certifications
+- Certificate of Merit, Riphah International University (Spring 2024; GPA 3.90–4.0; Vice Chancellor's Highest Honor List)
+- Cisco Networking Basics (May 2026)
+- Cisco JavaScript Essentials 2 (May 2025)
+- 3.89 grade, BS Computer Science Class of 2027
+- LinkedIn: https://www.linkedin.com/in/muhammad-hamad-asghar/
+
 ### Education History
-- **Bachelors - Computer Science (cont.):** 7th Semester (In Progress), Riphah International University
+- **Bachelors - Computer Science (cont.):** 7th Semester (In Progress), Riphah International University, Oct 2023 – Jul 2027
 - **FSc - Pre-Medical (2021 – 2023):** BISE D.I. Khan Board
 - **Matric - Science (2019 – 2021):** BISE D.I. Khan Board
 

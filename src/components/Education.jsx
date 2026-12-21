@@ -4,9 +4,9 @@ const EDUCATION_HISTORY = [
   {
     degree: 'Bachelors - Computer Science (cont.)',
     institution: 'Riphah International University',
-    duration: '2023 – Present',
-    badge: '7th Semester (In Progress)',
-    details: 'Pursuing comprehensive computer science curriculum including Data Structures, Algorithms, OOP, Database Systems, Software Engineering, and Capstone Project development.'
+    duration: 'Oct 2023 – Jul 2027',
+    badge: '7th Semester • Class of 2027',
+    details: 'BS Computer Science with a 3.89 grade. Coursework includes Data Structures, Algorithms, OOP, Database Systems, and Software Engineering. Certificate of Merit and Vice Chancellor\u2019s (Highest) Honor List, Spring 2024.'
   },
   {
     degree: 'FSc - Pre-Medical',

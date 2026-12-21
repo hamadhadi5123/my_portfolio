@@ -36,7 +36,7 @@ export default function About() {
             <div className="about-card-badge">01</div>
             <h3 className="about-card-title">Academic Journey</h3>
             <p>
-              Hello! My name is <strong>Hamad</strong>, and I am an enthusiastic and motivated undergraduate pursuing a Bachelor of Science in Computer Science in my 7th semester at <strong>Riphah International University</strong>. I focus on bridging solid theoretical foundations with production-quality engineering.
+              Hello! My name is <strong>Hamad</strong> — an aspiring software engineer in my 7th semester of BS Computer Science at <strong>Riphah International University</strong> (Class of 2027), based in Lahore, Pakistan, with a 3.89 grade and a Certificate of Merit for academic excellence.
             </p>
           </div>
 
@@ -44,7 +44,7 @@ export default function About() {
             <div className="about-card-badge">02</div>
             <h3 className="about-card-title">Technical Domain</h3>
             <p>
-              My hands-on experience covers cross-platform mobile client development with Flutter &amp; Dart, object-oriented software design in C++ and Java, data analysis with Python, and interactive physics-driven game loops built in Unity.
+              I work with <strong>Python, C++, Java, and JavaScript</strong>, plus React, Flutter &amp; Dart, Firebase, MySQL, MongoDB, and SQLite — building web, mobile, desktop, and AI-powered software.
             </p>
           </div>
 
@@ -52,7 +52,7 @@ export default function About() {
             <div className="about-card-badge">03</div>
             <h3 className="about-card-title">Capstone &amp; Vision</h3>
             <p>
-              Presently actively researching and engineering my final year project, <strong>DataMind FYP</strong>, exploring data-driven intelligence and machine learning pipelines, while adhering to modern CI/CD automation principles.
+              I&rsquo;m the Lead Developer of <strong>DataMind</strong>, my final year project: a Python/PySide6 desktop AI co-pilot that helps students learn data science without becoming dependent on AI. I&rsquo;m open to software engineering internships and entry-level roles in Lahore or remote.
             </p>
           </div>
         </div>

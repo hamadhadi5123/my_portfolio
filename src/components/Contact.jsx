@@ -3,7 +3,6 @@ import React, { useState } from 'react';
 export default function Contact() {
   const [copyStatus, setCopyStatus] = useState('');
   const email = 'muhammadhamadasghar@gmail.com';
-  const phone = '0344-7971027';
 
   const handleCopyEmail = async () => {
     try {
@@ -32,7 +31,7 @@ export default function Contact() {
           <h2 className="section-title">Start a Conversation</h2>
           <div className="accent-bar"></div>
           <p className="section-intro">
-            Have a project, academic collaboration, or software opportunity in mind? Feel free to reach out directly.
+            I&rsquo;m open to software engineering internships and entry-level opportunities in Lahore or remote. Feel free to reach out directly.
           </p>
         </div>
 
@@ -40,7 +39,7 @@ export default function Contact() {
           <div className="contact-card-inner">
             <h3 className="contact-main-heading">Get in touch directly</h3>
             <p className="contact-note">
-              Direct communication via authenticated client channels. No unverified third-party form handler required.
+              The fastest way to reach me is email or LinkedIn. You can also explore my code on GitHub.
             </p>
 
             <div className="contact-details-grid">
@@ -52,9 +51,14 @@ export default function Contact() {
               </div>
 
               <div className="contact-pill-item">
-                <span className="pill-item-label">Phone</span>
-                <a href={`tel:${phone.replace(/-/g, '')}`} className="pill-item-value">
-                  {phone}
+                <span className="pill-item-label">LinkedIn</span>
+                <a
+                  href="https://www.linkedin.com/in/muhammad-hamad-asghar/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="pill-item-value"
+                >
+                  linkedin.com/in/muhammad-hamad-asghar
                 </a>
               </div>
 
@@ -73,7 +77,7 @@ export default function Contact() {
               <div className="contact-pill-item">
                 <span className="pill-item-label">Location</span>
                 <span className="pill-item-value">
-                  Jhoke Malkani, Tehsil Paharpur, Dist. D.I. Khan, Pakistan
+                  Lahore, Punjab, Pakistan
                 </span>
               </div>
             </div>

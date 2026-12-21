@@ -6,11 +6,11 @@ const SKILLS_DATA = [
     category: 'Programming Languages',
     type: 'languages',
     skills: [
-      { name: 'C++ Programming', detail: 'PF, OOP, Memory management' },
-      { name: 'Java Programming', detail: 'Core OOP, Collections, Multithreading' },
-      { name: 'Python Programming', detail: 'Scripting, Data handling, Analytics' },
-      { name: 'Dart', detail: 'Mobile client logic & reactive state' },
-      { name: 'JavaScript fundamentals', detail: 'Modern ES6+, Async & DOM' }
+      { name: 'Python Programming', detail: 'AI apps, PySide6 desktop, data handling' },
+      { name: 'C++ Programming', detail: 'PF, OOP, DSA, SFML games' },
+      { name: 'Java Programming', detail: 'Core OOP, JavaFX, Collections' },
+      { name: 'JavaScript', detail: 'Modern ES6+, Async, DOM, full-stack web' },
+      { name: 'Dart', detail: 'Mobile client logic & reactive state' }
     ]
   },
   {
@@ -20,7 +20,7 @@ const SKILLS_DATA = [
       { name: 'React.js', detail: 'Component design, Hooks, State lifecycle' },
       { name: 'Flutter & Dart', detail: 'Cross-platform native mobile apps' },
       { name: 'HTML5 & CSS3', detail: 'Semantic markup, Flexbox, CSS Grid' },
-      { name: 'Firebase fundamentals', detail: 'Auth, Firestore, Cloud messaging' },
+      { name: 'Firebase', detail: 'Auth (email, Google, phone OTP), Cloud Firestore' },
       { name: 'Mobile App Development', detail: 'State architecture & responsive UI' }
     ]
   },
@@ -30,16 +30,18 @@ const SKILLS_DATA = [
     skills: [
       { name: 'Object-Oriented Programming (OOP)', detail: 'Inheritance, Polymorphism, Design' },
       { name: 'Data Structures & Algorithms (DSA)', detail: 'Trees, Graphs, Matrices, Sorting' },
-      { name: 'Database Management & SQL', detail: 'Relational design, Queries, Normalization' },
+      { name: 'Databases', detail: 'MySQL, MongoDB, SQLite, SQL design' },
+      { name: 'Artificial Intelligence (AI)', detail: 'AI co-pilots, ML concepts, scaffolding systems' },
       { name: 'Problem Solving', detail: 'Algorithmic optimization & structured debug' }
     ]
   },
   {
-    category: 'Tools & Game Engines',
+    category: 'Tools & Platforms',
     type: 'tools',
     skills: [
       { name: 'Git & GitHub', detail: 'Version control, Branching, PRs' },
-      { name: 'Unity Engine', detail: 'Physics, 2D/3D colliders, C# scripting' }
+      { name: 'Unity Engine', detail: 'Physics, 2D/3D colliders, C# scripting' },
+      { name: 'Vite & GitHub Actions', detail: 'Build tooling, CI/CD to GitHub Pages' }
     ]
   }
 ];
@@ -109,7 +111,7 @@ export default function Skills() {
             className={`pill-tab ${filter === 'tools' ? 'active' : ''}`}
             onClick={() => setFilter('tools')}
           >
-            Tools &amp; Unity
+            Tools &amp; Platforms
           </button>
         </div>
 

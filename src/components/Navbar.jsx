@@ -58,6 +58,11 @@ export default function Navbar() {
               </a>
             </li>
             <li>
+              <a href="#achievements" className="nav-link" onClick={closeMenu}>
+                Achievements
+              </a>
+            </li>
+            <li>
               <a href="#hobbies" className="nav-link" onClick={closeMenu}>
                 Interests
               </a>

@@ -113,17 +113,17 @@ export default function Hero() {
         {/* Left Column: Editorial Headline & Actions */}
         <div className="hero-content">
           <div className="hero-kicker" ref={kickerRef}>
-            <span>SOFTWARE</span> / <span>MOBILE</span> / <span>AI &amp; DATA</span>
+            <span>ASPIRING SOFTWARE ENGINEER</span> / <span>AI &amp; WEB DEVELOPMENT</span>
           </div>
 
           <h1 className="hero-title" ref={titleRef}>
             <span className="hero-author-label">Muhammad Hamad Asghar</span>
-            New possibilities for <br />
-            <span className="hero-highlight">ambitious software</span>
+            Building intelligent, <br />
+            <span className="hero-highlight">helpful software</span>
           </h1>
 
           <p className="hero-subtitle" ref={subtitleRef}>
-            Undergraduate Computer Science student at <strong>Riphah International University</strong> (7th semester). Engineering modern mobile applications, game physics, and intelligent data systems that transform complex challenges into elegant solutions.
+            Computer Science student at <strong>Riphah International University</strong> (7th semester, Class of 2027) and Lead Developer of <strong>DataMind</strong>, my AI final year project. I build with <strong>Python &bull; C++ &bull; Java &bull; JavaScript &bull; AI</strong> — and I&rsquo;m open to software engineering internships and entry-level opportunities in Lahore or remote.
           </p>
 
           <div className="hero-actions" ref={actionsRef}>
@@ -134,6 +134,18 @@ export default function Hero() {
               Get in touch
             </a>
           </div>
+
+          <div className="hero-socials" aria-label="Social profiles">
+            <a href="https://www.linkedin.com/in/muhammad-hamad-asghar/" target="_blank" rel="noopener noreferrer" className="social-link">LinkedIn</a>
+            <a href="https://github.com/hamadhadi5123" target="_blank" rel="noopener noreferrer" className="social-link">GitHub</a>
+          </div>
+
+          <ul className="hero-stats" aria-label="Highlights">
+            <li><strong>3.89</strong><span>Grade</span></li>
+            <li><strong>Class of 2027</strong><span>BS Computer Science</span></li>
+            <li><strong>2</strong><span>Cisco certifications</span></li>
+            <li><strong>Honor List</strong><span>Certificate of Merit</span></li>
+          </ul>
         </div>
 
         {/* Right Column: Organic Curved Blob with Video & Portrait */}
@@ -151,7 +163,7 @@ export default function Hero() {
             {/* Real Portrait of Hamad */}
             <img
               src="./images/profile.jpg"
-              alt="Muhammad Hamad Asghar"
+              alt="Portrait of Muhammad Hamad Asghar"
               className="blob-portrait-layer"
               onError={(e) => {
                 e.currentTarget.src = './images/avatar.svg';
@@ -164,8 +176,8 @@ export default function Hero() {
           <div className="hero-floating-badge" ref={badgeRef}>
             <span className="badge-pulse-dot"></span>
             <div className="badge-text">
-              <strong>7th Semester BSCS</strong>
-              <span>Riphah International Univ</span>
+              <strong>Open to internships</strong>
+              <span>Lahore &bull; Remote</span>
             </div>
           </div>
         </div>
